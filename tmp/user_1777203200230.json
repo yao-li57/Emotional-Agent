@@ -1,0 +1,34 @@
+{
+  "userId": "user123",
+  "relationshipStatus": "DATING",
+  "interests": ["旅行", "美食", "电影"],
+  "communicationStyle": "GENTLE",
+  "keyIssues": ["沟通不畅", "时间分配"],
+  "preferences": {
+    "preferredContactTime": "晚上",
+    "loveLanguage": "quality_time",
+    "preferredContactTime": {
+      "key": "preferredContactTime",
+      "value": "晚上",
+      "confidence": 0.7625,
+      "mentionCount": 1,
+      "firstMentioned": "2026-04-26T20:30:00",
+      "lastMentioned": "2026-04-26T20:30:00",
+      "level": "MEDIUM",
+      "source": "explicit_statement",
+      "emotionalIntensity": 0.75,
+      "isContradicted": false
+    }
+  },
+  "interactionHistory": [
+    {
+      "timestamp": "2026-04-26T20:30:00",
+      "topic": "异地恋沟通",
+      "sentiment": "NEGATIVE",
+      "extractedPreferences": ["relationshipStatus", "keyIssues"],
+      "summary": "提取到 2 个偏好项"
+    }
+  ],
+  "lastUpdateTime": "2026-04-26T20:30:00",
+  "createdAt": "2026-04-20T15:00:00"
+}
